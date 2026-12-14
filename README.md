@@ -34,5 +34,6 @@ Made by Miss Heda. Please do not reupload or repack this mod.
 
 ## Links
 
+- Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3856327649
 - Discord (bug reports, ideas): https://discord.gg/Jud6gyzFYx
 - Ko-fi: https://ko-fi.com/missheda
