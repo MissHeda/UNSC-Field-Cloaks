@@ -8,18 +8,19 @@ A hooded field cloak and a poncho for Arma 3. They go in the facewear slot and a
 
 - **Cloak and poncho** – two cuts, each with the hood up or down
 - **Eight colours** – Black, Brown, Gray, Green, Olive, Tan, White and Dark Maroon
+- **Six camouflage patterns** – Woodland, Brushstroke, Tiger Stripe, T-Block, Desert Night and Snow
 - **Three wear levels** – pristine, dirty and filthy
 - **UNSC emblem** – stitched on the back, or a plain back
 - **ACE Wardrobe** – switch hood up / down and cloak / poncho in the field
 - **ACE3 Arsenal Extended** – one Arsenal entry with every option
 
-192 items in all. Class names: [CLASSNAMES.md](CLASSNAMES.md).
+336 items in all. Class names: [CLASSNAMES.md](CLASSNAMES.md).
 
 ## Good to know
 
 - **Requires:** nothing but Arma 3. Load it on the server and every client.
 - **Optional:** [ACE3](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057) for the Wardrobe switch, [ACE3 Arsenal Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2522638637) for the Arsenal options.
-- **Facewear slot:** it takes the place of goggles or a balaclava. Like all facewear, you don't see it in first person.
+- **Facewear slot:** it takes the place of goggles or a balaclava. You should not see it in first person; if you do, please report it.
 
 ## Supported by
 
